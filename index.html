@@ -322,6 +322,32 @@ section { padding: 72px 24px; max-width: 720px; margin: 0 auto; }
 .event-card.haldi { border-left-color: #dbb840; border-right-color: #dbb840; }
 .event-card.wedding { border-left-color: var(--blush-deep); border-right-color: var(--blush-deep); }
 .event-card.doli { border-left-color: var(--gold); border-right-color: var(--gold); }
+.event-card.sagan { border-left-color: #cf8a8a; border-right-color: #cf8a8a; }
+.event-card.sangeet { border-left-color: #a87bc4; border-right-color: #a87bc4; }
+.event-card.reception { border-left-color: #b5683f; border-right-color: #b5683f; }
+
+.dress-code {
+  margin-top: 18px; padding-top: 14px;
+  border-top: 0.5px solid rgba(201,160,108,0.3);
+}
+.dress-code-label {
+  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 5px;
+}
+.dress-code-theme {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px; font-weight: 600; font-style: italic;
+  color: var(--blush-dark);
+}
+.dress-code-palette {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px; color: var(--text-light); margin-top: 2px;
+}
+.dress-code-note {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px; font-style: italic;
+  color: var(--rose-text); margin-top: 7px;
+}
 
 .event-name {
   font-family: 'Great Vibes', cursive;
@@ -347,6 +373,22 @@ section { padding: 72px 24px; max-width: 720px; margin: 0 auto; }
 .event-venue {
   font-size: 18px; font-weight: 700; font-style: italic;
   color: var(--gold); margin-top: 10px;
+}
+.event-venue a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(138,63,63,0.35);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 0.2s;
+}
+.event-venue a:hover { text-decoration-color: var(--rose-text); }
+.venue-pin {
+  display: inline-block; width: 0.78em; height: 0.78em;
+  margin-right: 5px; vertical-align: -0.08em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill-rule='evenodd'%3E%3Cpath%20d='M12%202C8.1%202%205%205.1%205%209c0%205.2%207%2013%207%2013s7-7.8%207-13c0-3.9-3.1-7-7-7zm0%204.5A2.5%202.5%200%201012%2011.5%202.5%202.5%200%200012%206.5z'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill-rule='evenodd'%3E%3Cpath%20d='M12%202C8.1%202%205%205.1%205%209c0%205.2%207%2013%207%2013s7-7.8%207-13c0-3.9-3.1-7-7-7zm0%204.5A2.5%202.5%200%201012%2011.5%202.5%202.5%200%200012%206.5z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 /* =============================================
@@ -374,7 +416,7 @@ section { padding: 72px 24px; max-width: 720px; margin: 0 auto; }
   background: var(--rose-text); color: #fdf3e8;
   font-family: 'Playfair Display', serif; font-style: italic;
   font-size: 13px; font-size: 3.8cqw;
-  letter-spacing: 0.25em; text-transform: uppercase;
+  letter-spacing: 0.25em; text-transform: uppercase; white-space: nowrap;
 }
 .venue-name {
   margin-top: 12px; margin-top: 3.5cqw;
@@ -650,20 +692,42 @@ section { padding: 72px 24px; max-width: 720px; margin: 0 auto; }
   </div>
 
   <div class="event-list">
-    <div class="event-card mehandi fade-in">
-      <div class="event-name">Mehandi</div>
-      <div class="event-hindi" lang="hi">मेहंदी की खुशबू, रिश्तों का प्यार, सजने लगा खुशियों का संसार</div>
-      <div class="event-date">Tuesday, <span class="nw">9th February 2027</span></div>
-      <div class="event-time">6:00 PM onwards</div>
-      <div class="event-venue">Lotus Hall, Chevron Banquet</div>
+    <div class="event-card sagan fade-in">
+      <div class="event-name">Sagan</div>
+      <div class="event-hindi" lang="hi">शगुन की शुभ घड़ी आई, रिश्तों में नई बहार छाई</div>
+      <div class="event-date">Monday, <span class="nw">8th February 2027</span></div>
+      <div class="event-time">11:00 AM onwards</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/AZvrmzoyYvR8c1E9A" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Hotel Centrum, Baraut</a></div>
     </div>
 
     <div class="event-card haldi fade-in">
       <div class="event-name">Haldi</div>
       <div class="event-hindi" lang="hi">पीली हल्दी, पीले हाथ, खुशियों की बरसे सोंगात</div>
-      <div class="event-date">Wednesday, <span class="nw">10th February 2027</span></div>
-      <div class="event-time">10:00 AM onwards</div>
-      <div class="event-venue">Lotus Hall, Chevron Banquet</div>
+      <div class="event-date">Monday, <span class="nw">8th February 2027</span></div>
+      <div class="event-time">5:00 PM onwards</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/PUUmhb1r87X41KKHA" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Residence, Baraut</a></div>
+      <div class="dress-code">
+        <div class="dress-code-label">Dress Code</div>
+        <div class="dress-code-theme">Whites &amp; Neutrals</div>
+        <div class="dress-code-palette">White, ivory, cream &amp; soft neutral shades</div>
+        <div class="dress-code-note">Let's leave the sunshine yellow to our groom.</div>
+      </div>
+    </div>
+
+    <div class="event-card sangeet fade-in">
+      <div class="event-name">Sangeet</div>
+      <div class="event-hindi" lang="hi">गीत, संगीत और नृत्य की शाम, खुशियों से सजा हर धाम</div>
+      <div class="event-date">Tuesday, <span class="nw">9th February 2027</span></div>
+      <div class="event-time">6:00 PM onwards</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/PUUmhb1r87X41KKHA" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Residence, Baraut</a></div>
+    </div>
+
+    <div class="event-card mehandi fade-in">
+      <div class="event-name">Mehandi</div>
+      <div class="event-hindi" lang="hi">मेहंदी की खुशबू, रिश्तों का प्यार, सजने लगा खुशियों का संसार</div>
+      <div class="event-date">Tuesday, <span class="nw">9th February 2027</span></div>
+      <div class="event-time">6:00 PM onwards</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/PUUmhb1r87X41KKHA" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Residence, Baraut</a></div>
     </div>
 
     <div class="event-card wedding fade-in">
@@ -672,14 +736,22 @@ section { padding: 72px 24px; max-width: 720px; margin: 0 auto; }
       <div class="event-date">Wednesday, <span class="nw">10th February 2027</span></div>
       <div class="event-time">Welcome of Baraat — 7:00 PM</div>
       <div class="event-time">Dinner — 9:00 PM onwards</div>
-      <div class="event-venue">Platinum Hall, Chevron Banquet</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/PzLhX6ioNS6wh6Ar7" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Platinum Hall, Chevron Banquet</a></div>
     </div>
 
     <div class="event-card doli fade-in">
       <div class="event-name">Doli</div>
       <div class="event-hindi" lang="hi">तारों की छाँव में</div>
       <div class="event-date">Thursday, <span class="nw">11th February 2027</span></div>
-      <div class="event-venue">Platinum Hall, Chevron Banquet</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/PzLhX6ioNS6wh6Ar7" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Platinum Hall, Chevron Banquet</a></div>
+    </div>
+
+    <div class="event-card reception fade-in">
+      <div class="event-name">Reception</div>
+      <div class="event-hindi" lang="hi">स्नेह और आशीर्वाद के साथ, स्वागत है आपका इस शुभ रात</div>
+      <div class="event-date">Thursday, <span class="nw">11th February 2027</span></div>
+      <div class="event-time">7:00 PM onwards</div>
+      <div class="event-venue"><a href="https://maps.app.goo.gl/n8Cvoj99gs58Das17" target="_blank" rel="noopener"><span class="venue-pin" aria-hidden="true"></span>Raj Palace, Baraut</a></div>
     </div>
   </div>
 </section>
@@ -694,7 +766,7 @@ section { padding: 72px 24px; max-width: 720px; margin: 0 auto; }
   <div class="venue-frame fade-in">
     <img src="art/venue-frame.svg" class="venue-frame-art" alt="" aria-hidden="true">
     <div class="venue-frame-body">
-      <div class="venue-pill">Venue</div>
+      <div class="venue-pill">Wedding Venue</div>
       <div class="venue-name">Chevron Banquet</div>
       <div class="venue-address">
         Hoshiyarpur, Main Road, Sector-51<br>
